@@ -12,6 +12,17 @@
 		while (have_posts()) :
 			the_post();
 		?>
+ 		<style>
+ 			.border-boletin {
+ 				padding: 0 40px !important;
+ 			}
+
+ 			@media (max-width: 1399.98px) {
+ 				.border-boletin {
+ 					padding: 0 20px !important;
+ 				}
+ 			}
+ 		</style>
  		<section class="section-h"></section>
  		<main>
  			<?php add_revslider('slider-2', 'homepage'); ?>
@@ -47,7 +58,7 @@
  						setTimeout(function() {
  							var placeholder = document.getElementById('video-placeholder');
  							placeholder.innerHTML = '<video autoplay muted loop playsinline class="video-bg"><source src="<?php echo get_template_directory_uri(); ?>/mp4/bg-video.mp4" type="video/mp4"></video>';
- 						}, 5000); 
+ 						}, 5000);
  					});
  				</script>
  				<div class="overlay"></div>
@@ -180,7 +191,7 @@
  						</div>
  					</div>
 
- 					<div class="row justify-content-center align-items-center mt-4 mt-md-4 mt-lg-5 mt-xl-3 ">
+ 					<div class="row justify-content-center align-items-center mt-4 mt-md-4 mt-lg-5 mt-xl-3 mt-xxl-5">
  						<!-- <div class="col-lg-3 text-center">
 						<div class="descripcion-servicios ">
 							<a class="btn-icono" href="#" target="_blank">
@@ -194,7 +205,7 @@
 						</div>
 					</div> -->
  						<div class="col-lg-3 text-center border-boletin">
- 							<div class="descripcion-servicios mt-0 mt-lg-3 mt-xl-4 ">
+ 							<div class=" mt-0 mt-lg-4 mt-xl-1 mt-xxl-3">
  								<a class="btn-icono" href="https://prepaenlinea.sep.gob.mx/bolsa-trabajo/" target="_blank">
  									<svg width="105" height="55" viewBox="0 0 170 92" fill="none" xmlns="http://www.w3.org/2000/svg">
  										<path d="M149.48 14.71C150.13 15.08 150.65 15.58 151.06 16.23V9.66H154.71V28.25H151.21V26.34C150.7 27.16 150.11 27.75 149.45 28.12C148.79 28.49 147.98 28.68 147 28.68C145.39 28.68 144.04 28.03 142.94 26.73C141.84 25.43 141.29 23.76 141.29 21.72C141.29 19.37 141.83 17.52 142.91 16.17C143.99 14.82 145.44 14.15 147.25 14.15C148.08 14.15 148.82 14.33 149.47 14.7L149.48 14.71ZM150.37 24.51C150.9 23.75 151.17 22.77 151.17 21.57C151.17 19.89 150.74 18.68 149.89 17.96C149.37 17.52 148.76 17.3 148.07 17.3C147.02 17.3 146.25 17.7 145.75 18.49C145.25 19.28 145.01 20.27 145.01 21.45C145.01 22.72 145.26 23.74 145.76 24.5C146.26 25.26 147.02 25.64 148.04 25.64C149.06 25.64 149.83 25.26 150.36 24.5L150.37 24.51Z" fill="url(#paint0_linear_3154_25)" />
@@ -286,8 +297,8 @@
  						</div>
  					</div>
 
- 					<div class="row justify-content-center mt-lg-5 mt-3">
- 						<div class="col-lg-4 text-center mt-5 mt-md-5 mt-lg-2">
+ 					<div class="row justify-content-center mt-lg-5 mt-5 mt-xl-0 mt-xxl-5">
+ 						<div class="col-lg-4 text-center mt-5 mt-md-5 mt-lg-4 mt-xxl-0">
  							<p class="titulo-servicios-dos">Modelo educativo</p>
  							<p class="parrafo-servicios">
  								No escolarizado <br>
@@ -306,7 +317,7 @@
  								</svg>
  							</a>
  						</div>
- 						<div class="col-lg-4 text-center mt-3 mt-md-3 mt-lg-2">
+ 						<div class="col-lg-4 text-center mt-3 mt-md-3 mt-lg-4 mt-xxl-0">
  							<p class="titulo-servicios-dos">Plan de estudios</p>
  							<p class="parrafo-servicios">
  								2 años 6 meses <br>
@@ -328,22 +339,52 @@
  					</div>
 
  					<div class="row">
- 						<div class="line-boletines-svg d-none d-xl-inline-block">
- 							<div class=" text-center ">
- 								<svg viewBox="0 0 1324 732" fill="none" xmlns="http://www.w3.org/2000/svg">
- 									<path d="M797 384V385H527V384H797ZM824 357V256C824 241.089 811.912 229 797 229H527C512.088 229 500 241.089 500 256V357C500 371.912 512.088 384 527 384V385C511.536 385 499 372.464 499 357V256C499 240.537 511.536 228 527 228H797C812.464 228 825 240.537 825 256V357C825 372.464 812.464 385 797 385V384C811.912 384 824 371.912 824 357Z" fill="#D9D9D9" />
- 									<path d="M660.932 8.74224e-08L662.932 0V42.8906H660.932V8.74224e-08Z" fill="#D9D9D9" />
- 									<path d="M660.932 201.75H662.932V228.789H660.932V201.75Z" fill="#D9D9D9" />
- 									<path d="M0 171.75L0 71.0007C0 54.4321 13.4315 41.0007 30 41.0007H328V201.75H30V200.75H327V42.0007H30C13.9837 42.0007 1 54.9844 1 71.0007V171.75C1 187.766 13.9837 200.75 30 200.75V201.75L29.2256 201.74C13.0149 201.329 0 188.059 0 171.75Z" fill="#D9D9D9" />
- 									<path d="M662 41.0007V201.75H328V41.0007H662ZM329 200.75H661V42.0007H329V200.75Z" fill="#D9D9D9" />
- 									<path d="M997 41.0007V201.75H662V41.0007H997ZM663 200.75H996V42.0007H663V200.75Z" fill="#D9D9D9" />
- 									<path d="M660.932 384.569L662.932 384.569V426.363L660.932 426.363V384.569Z" fill="#D9D9D9" />
- 									<path d="M660.932 666.152H662.932V731.42H660.932V666.152Z" fill="#D9D9D9" />
- 									<path d="M223.775 636.152V456.363C223.775 439.795 237.206 426.363 253.775 426.363H662V666.152H253.775V665.152H661V427.363H253.775C237.758 427.363 224.775 440.347 224.775 456.363V636.152C224.775 652.169 237.759 665.152 253.775 665.152V666.152L253 666.143C237.047 665.738 224.189 652.88 223.784 636.927L223.775 636.152Z" fill="#D9D9D9" />
- 									<path d="M1099.23 636.152V456.363C1099.23 440.347 1086.24 427.364 1070.23 427.363H663V665.152H1070.23V666.152H662V426.363H1070.23L1071 426.373C1087.21 426.784 1100.23 440.054 1100.23 456.363V636.152L1100.22 636.927C1099.81 652.88 1086.95 665.738 1071 666.143L1070.23 666.152V665.152C1086.24 665.152 1099.23 652.168 1099.23 636.152Z" fill="#D9D9D9" />
- 									<path d="M1323 171.75V71.0007C1323 54.9844 1310.02 42.0007 1294 42.0007H998V200.75H1294V201.75H997V41.0007H1294L1294.77 41.0104C1310.99 41.4212 1324 54.6911 1324 71.0007V171.75L1323.99 172.524C1323.59 188.478 1310.73 201.336 1294.77 201.74L1294 201.75V200.75C1310.02 200.75 1323 187.766 1323 171.75Z" fill="#D9D9D9" />
- 								</svg>
+ 						<div class="line-boletines-svg d-none d-xl-inline-block" style="top:-55px;">
+ 							<div class=" text-center " >
+<svg class="svg-responsivo-742" viewBox="0 0 1324 742" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Líneas verticales centrales (grosor fijo de 2px) -->
+  <line x1="662" y1="0"      x2="662" y2="41.5"   stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+  <line x1="662" y1="231.25" x2="662" y2="258.5"  stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+  <line x1="662" y1="434.5"  x2="662" y2="456.86" stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+  <line x1="662" y1="705.65" x2="662" y2="742"    stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
 
+  <!-- Fila superior: 4 cajas (Y: 41.5 a 231.25 -> alto 189.75) -->
+  <path d="M 328 41.5 H 30 A 29.5 29.5 0 0 0 0.5 71 V 201.75 A 29.5 29.5 0 0 0 30 231.25 H 328 Z" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+  <rect x="328" y="41.5" width="334" height="189.75" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+  <rect x="662" y="41.5" width="335" height="189.75" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+  <path d="M 997 41.5 H 1294 A 29.5 29.5 0 0 1 1323.5 71 V 201.75 A 29.5 29.5 0 0 1 1294 231.25 H 997 Z" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+
+  <!-- Caja central (X: 499.5 a 824.5, Y: 258.5 a 434.5 -> alto 176) -->
+  <rect x="499.5" y="258.5" width="325" height="176" rx="26.5" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+
+  <!-- Fila inferior: 2 cajas (Y: 456.86 a 705.65 -> alto 248.79) -->
+  <path d="M 662 456.86 H 253.77 A 29.5 29.5 0 0 0 224.27 486.36 V 676.15 A 29.5 29.5 0 0 0 253.77 705.65 H 662 Z" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+  <path d="M 662 456.86 H 1070.23 A 29.5 29.5 0 0 1 1099.73 486.36 V 676.15 A 29.5 29.5 0 0 1 1070.23 705.65 H 662 Z" 
+        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+</svg>
+								
+
+<!-- <svg  viewBox="0 0 1324 732" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M797 414V415H527V414H797ZM824 387V286C824 271.089 811.912 259 797 259H527C512.088 259 500 271.089 500 286V387C500 401.912 512.088 414 527 414V415C511.536 415 499 402.464 499 387V286C499 270.537 511.536 258 527 258H797C812.464 258 825 270.537 825 286V387C825 402.464 812.464 415 797 415V414C811.912 414 824 401.912 824 387Z" fill="#D9D9D9"/>
+<path d="M660.932 8.74224e-08L662.932 0V42.8906H660.932V8.74224e-08Z" fill="#D9D9D9"/>
+<path d="M660.932 231.75H662.932V258.789H660.932V231.75Z" fill="#D9D9D9"/>
+<path d="M0 201.75L0 71.0007C0 54.4321 13.4315 41.0007 30 41.0007H328V231.75H30V230.75H327V42.0007H30C13.9837 42.0007 1 54.9844 1 71.0007V201.75C1 217.766 13.9837 230.75 30 230.75V231.75L29.2256 231.74C13.0149 231.329 0 218.059 0 201.75Z" fill="#D9D9D9"/>
+<path d="M662 41.0007V231.75H328V41.0007H662ZM329 230.75H661V42.0007H329V230.75Z" fill="#D9D9D9"/>
+<path d="M997 41.0007V231.75H662V41.0007H997ZM663 230.75H996V42.0007H663V230.75Z" fill="#D9D9D9"/>
+<path d="M660.932 414.569H662.932V456.363H660.932V414.569Z" fill="#D9D9D9"/>
+<path d="M660.932 696.152H662.932V731.42H660.932V696.152Z" fill="#D9D9D9"/>
+<path d="M223.775 666.152V486.363C223.775 469.795 237.206 456.363 253.775 456.363H662V696.152H253.775V695.152H661V457.363H253.775C237.758 457.363 224.775 470.347 224.775 486.363V666.152C224.775 682.169 237.759 695.152 253.775 695.152V696.152L253 696.143C237.047 695.738 224.189 682.88 223.784 666.927L223.775 666.152Z" fill="#D9D9D9"/>
+<path d="M1099.23 666.152V486.363C1099.23 470.347 1086.24 457.364 1070.23 457.363H663V695.152H1070.23V696.152H662V456.363H1070.23L1071 456.373C1087.21 456.784 1100.23 470.054 1100.23 486.363V666.152L1100.22 666.927C1099.81 682.88 1086.95 695.738 1071 696.143L1070.23 696.152V695.152C1086.24 695.152 1099.23 682.168 1099.23 666.152Z" fill="#D9D9D9"/>
+<path d="M1323 201.75V71.0007C1323 54.9844 1310.02 42.0007 1294 42.0007H998V230.75H1294V231.75H997V41.0007H1294L1294.77 41.0104C1310.99 41.4212 1324 54.6911 1324 71.0007V201.75L1323.99 202.524C1323.59 218.478 1310.73 231.336 1294.77 231.74L1294 231.75V230.75C1310.02 230.75 1323 217.766 1323 201.75Z" fill="#D9D9D9"/>
+</svg> -->
+
+ 								
 
  								<!-- <svg viewBox="0 0 1324 702" fill="none" xmlns="http://www.w3.org/2000/svg">
 							<path d="M660.932 -0.000488194L662.932 -0.000488281V42.8901H660.932V-0.000488194Z" fill="#D9D9D9"/>
@@ -437,44 +478,44 @@
  					<div class="row text-center">
  						<div class="col-12">
  							<div class="list">
-								<div class="list-item">
+ 								<div class="list-item">
  									<a href="https://prepaenlinea.sep.gob.mx/nos-emociona-presentar-a-las-personas-ganadoras-de-este-ano/" target="_blank">
  										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/10/Resultados_CCL_2026_Banner.webp" loading="lazy" alt="Concurso de calaveras literarias"
  											width="1296" height="279">
-									</a>
-								</div>
-								<div class="list-item">
+ 									</a>
+ 								</div>
+ 								<div class="list-item">
  									<a href="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/10/09C.05_Cartel-ganadores_Voces-que-Inspiran.pdf" target="_blank">
  										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/10/09C.05_Cartel-ganadores_Voces-que-Inspiran_Banner.webp" loading="lazy" alt="Concurso de calaveras literarias"
  											width="1296" height="279">
-									</a>
-								</div>								
-								<div class="list-item">
+ 									</a>
+ 								</div>
+ 								<div class="list-item">
  									<a href="https://bidiban.sep.gob.mx/Home" target="_blank">
  										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/09/Banners_Campana_BIDIBAN_Septiembre-02.webp" loading="lazy" alt="BIDIBAN"
  											width="1296" height="279">
-									</a>
-								</div>
-								<div class="list-item">
+ 									</a>
+ 								</div>
+ 								<div class="list-item">
  									<a href="https://dgb.sep.gob.mx/storage/recursos/PDF/yJVqptS2Fu-09C.05_Convocatoria_del_Proyecto_Voces_que_Inspiran_Transformacion.pdf" target="_blank">
  										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/09/09C.05_Convocatoria-Voces-que-Inspiran_Banner.webp" loading="lazy" alt="voces que inspirarn"
  											width="1296" height="279">
-									</a>
-								</div>
-								<div class="list-item">
+ 									</a>
+ 								</div>
+ 								<div class="list-item">
  									<a href="https://www.segundoinformedegobierno.gob.mx/" target="_blank">
  										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/08/Banner-Escritorio_-Segundo-Informe-scaled.webp" loading="lazy" alt="segundo informe de gobierno"
  											width="1296" height="279">
-									</a>
-								</div>
- 								
+ 									</a>
+ 								</div>
+
  								<div class=" list-item">
-									<a href="https://abcdelasemociones.sep.gob.mx/" target="_blank">
-										<img src="<?php echo get_template_directory_uri(); ?>/img/banners-h-6.webp" loading="lazy" alt="El ABC de las emociones salud mental para las y los jóvenes"
-											width="1296" height="279">
-									</a>
-								</div>
-								
+ 									<a href="https://abcdelasemociones.sep.gob.mx/" target="_blank">
+ 										<img src="<?php echo get_template_directory_uri(); ?>/img/banners-h-6.webp" loading="lazy" alt="El ABC de las emociones salud mental para las y los jóvenes"
+ 											width="1296" height="279">
+ 									</a>
+ 								</div>
+
  								<div class="list-item">
  									<a href="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2025/01/carteles-descrimincacion.pdf" target="_blank">
  										<img src="<?php echo get_template_directory_uri(); ?>/img/banners-h-2.webp" loading="lazy" alt="te descriminaron DENUNCIA"
@@ -492,19 +533,19 @@
  									<a href="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2025/07/09C.05_Banners_certificado_RVOE_Aviso_VF-1.png" target="_blank">
  										<img src="<?php echo get_template_directory_uri(); ?>/img/banners-h-5.webp" loading="lazy" alt="Estudios oficiales RVOE"
  											width="1296" height="279">
-									</a>
-							</div>
-						</div>
-
-						<button class=" show-hide-btn">
- 										<svg width="40" height="40">
- 											<use xlink:href="<?php echo get_template_directory_uri(); ?>/img/sprite.svg#show-hide-btn" />
- 										</svg>
-
- 										</button>
+ 									</a>
  								</div>
  							</div>
+
+ 							<button class=" show-hide-btn">
+ 								<svg width="40" height="40">
+ 									<use xlink:href="<?php echo get_template_directory_uri(); ?>/img/sprite.svg#show-hide-btn" />
+ 								</svg>
+
+ 							</button>
  						</div>
+ 					</div>
+ 				</div>
  			</section>
 
  			<section id="branding">
