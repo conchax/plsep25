@@ -341,65 +341,65 @@
  					<div class="row">
  						<div class="line-boletines-svg d-none d-xl-inline-block" style="top:-55px;">
  							<div class=" text-center " >
-<svg class="svg-responsivo-742" viewBox="0 0 1324 742" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Líneas verticales centrales (grosor fijo de 2px) -->
-  <line x1="662" y1="0"      x2="662" y2="41.5"   stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
-  <line x1="662" y1="231.25" x2="662" y2="258.5"  stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
-  <line x1="662" y1="434.5"  x2="662" y2="456.86" stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
-  <line x1="662" y1="705.65" x2="662" y2="742"    stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+								<svg class="svg-responsivo-742" viewBox="0 0 1324 742" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<!-- Líneas verticales centrales (grosor fijo de 2px) -->
+								<line x1="662" y1="0"      x2="662" y2="41.5"   stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+								<line x1="662" y1="231.25" x2="662" y2="258.5"  stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+								<line x1="662" y1="434.5"  x2="662" y2="456.86" stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
+								<line x1="662" y1="705.65" x2="662" y2="742"    stroke="#D9D9D9" stroke-width="2" vector-effect="non-scaling-stroke" />
 
-  <!-- Fila superior: 4 cajas (Y: 41.5 a 231.25 -> alto 189.75) -->
-  <path d="M 328 41.5 H 30 A 29.5 29.5 0 0 0 0.5 71 V 201.75 A 29.5 29.5 0 0 0 30 231.25 H 328 Z" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
-  <rect x="328" y="41.5" width="334" height="189.75" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
-  <rect x="662" y="41.5" width="335" height="189.75" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
-  <path d="M 997 41.5 H 1294 A 29.5 29.5 0 0 1 1323.5 71 V 201.75 A 29.5 29.5 0 0 1 1294 231.25 H 997 Z" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								<!-- Fila superior: 4 cajas (Y: 41.5 a 231.25 -> alto 189.75) -->
+								<path d="M 328 41.5 H 30 A 29.5 29.5 0 0 0 0.5 71 V 201.75 A 29.5 29.5 0 0 0 30 231.25 H 328 Z" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								<rect x="328" y="41.5" width="334" height="189.75" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								<rect x="662" y="41.5" width="335" height="189.75" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								<path d="M 997 41.5 H 1294 A 29.5 29.5 0 0 1 1323.5 71 V 201.75 A 29.5 29.5 0 0 1 1294 231.25 H 997 Z" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
 
-  <!-- Caja central (X: 499.5 a 824.5, Y: 258.5 a 434.5 -> alto 176) -->
-  <rect x="499.5" y="258.5" width="325" height="176" rx="26.5" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								<!-- Caja central (X: 499.5 a 824.5, Y: 258.5 a 434.5 -> alto 176) -->
+								<rect x="499.5" y="258.5" width="325" height="176" rx="26.5" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
 
-  <!-- Fila inferior: 2 cajas (Y: 456.86 a 705.65 -> alto 248.79) -->
-  <path d="M 662 456.86 H 253.77 A 29.5 29.5 0 0 0 224.27 486.36 V 676.15 A 29.5 29.5 0 0 0 253.77 705.65 H 662 Z" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
-  <path d="M 662 456.86 H 1070.23 A 29.5 29.5 0 0 1 1099.73 486.36 V 676.15 A 29.5 29.5 0 0 1 1070.23 705.65 H 662 Z" 
-        stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
-</svg>
+								<!-- Fila inferior: 2 cajas (Y: 456.86 a 705.65 -> alto 248.79) -->
+								<path d="M 662 456.86 H 253.77 A 29.5 29.5 0 0 0 224.27 486.36 V 676.15 A 29.5 29.5 0 0 0 253.77 705.65 H 662 Z" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								<path d="M 662 456.86 H 1070.23 A 29.5 29.5 0 0 1 1099.73 486.36 V 676.15 A 29.5 29.5 0 0 1 1070.23 705.65 H 662 Z" 
+										stroke="#D9D9D9" stroke-width="1" vector-effect="non-scaling-stroke" />
+								</svg>
 								
 
-<!-- <svg  viewBox="0 0 1324 732" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M797 414V415H527V414H797ZM824 387V286C824 271.089 811.912 259 797 259H527C512.088 259 500 271.089 500 286V387C500 401.912 512.088 414 527 414V415C511.536 415 499 402.464 499 387V286C499 270.537 511.536 258 527 258H797C812.464 258 825 270.537 825 286V387C825 402.464 812.464 415 797 415V414C811.912 414 824 401.912 824 387Z" fill="#D9D9D9"/>
-<path d="M660.932 8.74224e-08L662.932 0V42.8906H660.932V8.74224e-08Z" fill="#D9D9D9"/>
-<path d="M660.932 231.75H662.932V258.789H660.932V231.75Z" fill="#D9D9D9"/>
-<path d="M0 201.75L0 71.0007C0 54.4321 13.4315 41.0007 30 41.0007H328V231.75H30V230.75H327V42.0007H30C13.9837 42.0007 1 54.9844 1 71.0007V201.75C1 217.766 13.9837 230.75 30 230.75V231.75L29.2256 231.74C13.0149 231.329 0 218.059 0 201.75Z" fill="#D9D9D9"/>
-<path d="M662 41.0007V231.75H328V41.0007H662ZM329 230.75H661V42.0007H329V230.75Z" fill="#D9D9D9"/>
-<path d="M997 41.0007V231.75H662V41.0007H997ZM663 230.75H996V42.0007H663V230.75Z" fill="#D9D9D9"/>
-<path d="M660.932 414.569H662.932V456.363H660.932V414.569Z" fill="#D9D9D9"/>
-<path d="M660.932 696.152H662.932V731.42H660.932V696.152Z" fill="#D9D9D9"/>
-<path d="M223.775 666.152V486.363C223.775 469.795 237.206 456.363 253.775 456.363H662V696.152H253.775V695.152H661V457.363H253.775C237.758 457.363 224.775 470.347 224.775 486.363V666.152C224.775 682.169 237.759 695.152 253.775 695.152V696.152L253 696.143C237.047 695.738 224.189 682.88 223.784 666.927L223.775 666.152Z" fill="#D9D9D9"/>
-<path d="M1099.23 666.152V486.363C1099.23 470.347 1086.24 457.364 1070.23 457.363H663V695.152H1070.23V696.152H662V456.363H1070.23L1071 456.373C1087.21 456.784 1100.23 470.054 1100.23 486.363V666.152L1100.22 666.927C1099.81 682.88 1086.95 695.738 1071 696.143L1070.23 696.152V695.152C1086.24 695.152 1099.23 682.168 1099.23 666.152Z" fill="#D9D9D9"/>
-<path d="M1323 201.75V71.0007C1323 54.9844 1310.02 42.0007 1294 42.0007H998V230.75H1294V231.75H997V41.0007H1294L1294.77 41.0104C1310.99 41.4212 1324 54.6911 1324 71.0007V201.75L1323.99 202.524C1323.59 218.478 1310.73 231.336 1294.77 231.74L1294 231.75V230.75C1310.02 230.75 1323 217.766 1323 201.75Z" fill="#D9D9D9"/>
-</svg> -->
+								<!-- <svg  viewBox="0 0 1324 732" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M797 414V415H527V414H797ZM824 387V286C824 271.089 811.912 259 797 259H527C512.088 259 500 271.089 500 286V387C500 401.912 512.088 414 527 414V415C511.536 415 499 402.464 499 387V286C499 270.537 511.536 258 527 258H797C812.464 258 825 270.537 825 286V387C825 402.464 812.464 415 797 415V414C811.912 414 824 401.912 824 387Z" fill="#D9D9D9"/>
+								<path d="M660.932 8.74224e-08L662.932 0V42.8906H660.932V8.74224e-08Z" fill="#D9D9D9"/>
+								<path d="M660.932 231.75H662.932V258.789H660.932V231.75Z" fill="#D9D9D9"/>
+								<path d="M0 201.75L0 71.0007C0 54.4321 13.4315 41.0007 30 41.0007H328V231.75H30V230.75H327V42.0007H30C13.9837 42.0007 1 54.9844 1 71.0007V201.75C1 217.766 13.9837 230.75 30 230.75V231.75L29.2256 231.74C13.0149 231.329 0 218.059 0 201.75Z" fill="#D9D9D9"/>
+								<path d="M662 41.0007V231.75H328V41.0007H662ZM329 230.75H661V42.0007H329V230.75Z" fill="#D9D9D9"/>
+								<path d="M997 41.0007V231.75H662V41.0007H997ZM663 230.75H996V42.0007H663V230.75Z" fill="#D9D9D9"/>
+								<path d="M660.932 414.569H662.932V456.363H660.932V414.569Z" fill="#D9D9D9"/>
+								<path d="M660.932 696.152H662.932V731.42H660.932V696.152Z" fill="#D9D9D9"/>
+								<path d="M223.775 666.152V486.363C223.775 469.795 237.206 456.363 253.775 456.363H662V696.152H253.775V695.152H661V457.363H253.775C237.758 457.363 224.775 470.347 224.775 486.363V666.152C224.775 682.169 237.759 695.152 253.775 695.152V696.152L253 696.143C237.047 695.738 224.189 682.88 223.784 666.927L223.775 666.152Z" fill="#D9D9D9"/>
+								<path d="M1099.23 666.152V486.363C1099.23 470.347 1086.24 457.364 1070.23 457.363H663V695.152H1070.23V696.152H662V456.363H1070.23L1071 456.373C1087.21 456.784 1100.23 470.054 1100.23 486.363V666.152L1100.22 666.927C1099.81 682.88 1086.95 695.738 1071 696.143L1070.23 696.152V695.152C1086.24 695.152 1099.23 682.168 1099.23 666.152Z" fill="#D9D9D9"/>
+								<path d="M1323 201.75V71.0007C1323 54.9844 1310.02 42.0007 1294 42.0007H998V230.75H1294V231.75H997V41.0007H1294L1294.77 41.0104C1310.99 41.4212 1324 54.6911 1324 71.0007V201.75L1323.99 202.524C1323.59 218.478 1310.73 231.336 1294.77 231.74L1294 231.75V230.75C1310.02 230.75 1323 217.766 1323 201.75Z" fill="#D9D9D9"/>
+								</svg> -->
 
  								
 
  								<!-- <svg viewBox="0 0 1324 702" fill="none" xmlns="http://www.w3.org/2000/svg">
-							<path d="M660.932 -0.000488194L662.932 -0.000488281V42.8901H660.932V-0.000488194Z" fill="#D9D9D9"/>
-							<path d="M660.932 231.749H662.932V248.789H660.932V231.749Z" fill="#D9D9D9"/>
-							<path d="M0 201.749V71.0002C0 54.4316 13.4315 41.0002 30 41.0002H328V231.749H30V230.749H327V42.0002H30C13.9837 42.0002 1 54.9839 1 71.0002V201.749C1 217.765 13.9837 230.749 30 230.749V231.749L29.2256 231.739C13.0149 231.329 0 218.059 0 201.749Z" fill="#D9D9D9"/>
-							<path d="M662 41.0002V231.749H328V41.0002H662ZM329 230.749H661V42.0002H329V230.749Z" fill="#D9D9D9"/>
-							<path d="M997 41.0002V231.749H662V41.0002H997ZM663 230.749H996V42.0002H663V230.749Z" fill="#D9D9D9"/>
-							<path d="M336 334.78V279C336 262.431 349.431 249 366 249H662.338V364.78H366V363.78H661.338V250H366C349.984 250 337 262.984 337 279V334.78C337 350.796 349.984 363.78 366 363.78V364.78C349.431 364.78 336 351.349 336 334.78Z" fill="#D9D9D9"/>
-							<path d="M987.338 334.569V278.788C987.338 262.772 974.354 249.788 958.338 249.788H663V363.569H958.338V364.569H662V248.788H958.338C974.907 248.788 988.338 262.22 988.338 278.788V334.569C988.338 351.137 974.907 364.569 958.338 364.569V363.569C974.354 363.569 987.338 350.585 987.338 334.569Z" fill="#D9D9D9"/>
-							<path d="M660.932 364.569L662.932 364.569V406.363L660.932 406.363V364.569Z" fill="#D9D9D9"/>
-							<path d="M660.932 636.152H662.932V701.419H660.932V636.152Z" fill="#D9D9D9"/>
-							<path d="M223.775 606.152V436.363C223.775 419.794 237.206 406.363 253.775 406.363H662V636.152H253.775V635.152H661V407.363H253.775C237.758 407.363 224.775 420.347 224.775 436.363V606.152C224.775 622.168 237.759 635.152 253.775 635.152V636.152L253 636.142C237.047 635.738 224.189 622.88 223.784 606.926L223.775 606.152Z" fill="#D9D9D9"/>
-							<path d="M1099.23 606.152V436.363C1099.23 420.347 1086.24 407.363 1070.23 407.363H663V635.152H1070.23V636.152H662V406.363H1070.23L1071 406.373C1087.21 406.784 1100.23 420.053 1100.23 436.363V606.152L1100.22 606.926C1099.81 622.879 1086.95 635.738 1071 636.142L1070.23 636.152V635.152C1086.24 635.152 1099.23 622.168 1099.23 606.152Z" fill="#D9D9D9"/>
-							<path d="M1323 201.749V71.0002C1323 54.9839 1310.02 42.0002 1294 42.0002H998V230.749H1294V231.749H997V41.0002H1294L1294.77 41.0099C1310.99 41.4207 1324 54.6906 1324 71.0002V201.749L1323.99 202.524C1323.59 218.477 1310.73 231.335 1294.77 231.739L1294 231.749V230.749C1310.02 230.749 1323 217.765 1323 201.749Z" fill="#D9D9D9"/>
-							</svg> -->
+								<path d="M660.932 -0.000488194L662.932 -0.000488281V42.8901H660.932V-0.000488194Z" fill="#D9D9D9"/>
+								<path d="M660.932 231.749H662.932V248.789H660.932V231.749Z" fill="#D9D9D9"/>
+								<path d="M0 201.749V71.0002C0 54.4316 13.4315 41.0002 30 41.0002H328V231.749H30V230.749H327V42.0002H30C13.9837 42.0002 1 54.9839 1 71.0002V201.749C1 217.765 13.9837 230.749 30 230.749V231.749L29.2256 231.739C13.0149 231.329 0 218.059 0 201.749Z" fill="#D9D9D9"/>
+								<path d="M662 41.0002V231.749H328V41.0002H662ZM329 230.749H661V42.0002H329V230.749Z" fill="#D9D9D9"/>
+								<path d="M997 41.0002V231.749H662V41.0002H997ZM663 230.749H996V42.0002H663V230.749Z" fill="#D9D9D9"/>
+								<path d="M336 334.78V279C336 262.431 349.431 249 366 249H662.338V364.78H366V363.78H661.338V250H366C349.984 250 337 262.984 337 279V334.78C337 350.796 349.984 363.78 366 363.78V364.78C349.431 364.78 336 351.349 336 334.78Z" fill="#D9D9D9"/>
+								<path d="M987.338 334.569V278.788C987.338 262.772 974.354 249.788 958.338 249.788H663V363.569H958.338V364.569H662V248.788H958.338C974.907 248.788 988.338 262.22 988.338 278.788V334.569C988.338 351.137 974.907 364.569 958.338 364.569V363.569C974.354 363.569 987.338 350.585 987.338 334.569Z" fill="#D9D9D9"/>
+								<path d="M660.932 364.569L662.932 364.569V406.363L660.932 406.363V364.569Z" fill="#D9D9D9"/>
+								<path d="M660.932 636.152H662.932V701.419H660.932V636.152Z" fill="#D9D9D9"/>
+								<path d="M223.775 606.152V436.363C223.775 419.794 237.206 406.363 253.775 406.363H662V636.152H253.775V635.152H661V407.363H253.775C237.758 407.363 224.775 420.347 224.775 436.363V606.152C224.775 622.168 237.759 635.152 253.775 635.152V636.152L253 636.142C237.047 635.738 224.189 622.88 223.784 606.926L223.775 606.152Z" fill="#D9D9D9"/>
+								<path d="M1099.23 606.152V436.363C1099.23 420.347 1086.24 407.363 1070.23 407.363H663V635.152H1070.23V636.152H662V406.363H1070.23L1071 406.373C1087.21 406.784 1100.23 420.053 1100.23 436.363V606.152L1100.22 606.926C1099.81 622.879 1086.95 635.738 1071 636.142L1070.23 636.152V635.152C1086.24 635.152 1099.23 622.168 1099.23 606.152Z" fill="#D9D9D9"/>
+								<path d="M1323 201.749V71.0002C1323 54.9839 1310.02 42.0002 1294 42.0002H998V230.749H1294V231.749H997V41.0002H1294L1294.77 41.0099C1310.99 41.4207 1324 54.6906 1324 71.0002V201.749L1323.99 202.524C1323.59 218.477 1310.73 231.335 1294.77 231.739L1294 231.749V230.749C1310.02 230.749 1323 217.765 1323 201.749Z" fill="#D9D9D9"/>
+								</svg> -->
  							</div>
  						</div>
 
@@ -477,38 +477,15 @@
  				<div class="container">
  					<div class="row text-center">
  						<div class="col-12">
- 							<div class="list">
- 								<div class="list-item">
- 									<a href="https://prepaenlinea.sep.gob.mx/nos-emociona-presentar-a-las-personas-ganadoras-de-este-ano/" target="_blank">
- 										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/10/Resultados_CCL_2026_Banner.webp" loading="lazy" alt="Concurso de calaveras literarias"
- 											width="1296" height="279">
- 									</a>
- 								</div>
- 								<div class="list-item">
- 									<a href="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/10/09C.05_Cartel-ganadores_Voces-que-Inspiran.pdf" target="_blank">
- 										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/10/09C.05_Cartel-ganadores_Voces-que-Inspiran_Banner.webp" loading="lazy" alt="Concurso de calaveras literarias"
- 											width="1296" height="279">
- 									</a>
- 								</div>
+ 							<div class="list">							
+ 								
  								<div class="list-item">
  									<a href="https://bidiban.sep.gob.mx/Home" target="_blank">
  										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/09/Banners_Campana_BIDIBAN_Septiembre-02.webp" loading="lazy" alt="BIDIBAN"
  											width="1296" height="279">
  									</a>
  								</div>
- 								<div class="list-item">
- 									<a href="https://dgb.sep.gob.mx/storage/recursos/PDF/yJVqptS2Fu-09C.05_Convocatoria_del_Proyecto_Voces_que_Inspiran_Transformacion.pdf" target="_blank">
- 										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/09/09C.05_Convocatoria-Voces-que-Inspiran_Banner.webp" loading="lazy" alt="voces que inspirarn"
- 											width="1296" height="279">
- 									</a>
- 								</div>
- 								<div class="list-item">
- 									<a href="https://www.segundoinformedegobierno.gob.mx/" target="_blank">
- 										<img src="https://prepaenlinea.sep.gob.mx/wp-content/uploads/2026/08/Banner-Escritorio_-Segundo-Informe-scaled.webp" loading="lazy" alt="segundo informe de gobierno"
- 											width="1296" height="279">
- 									</a>
- 								</div>
-
+ 								
  								<div class=" list-item">
  									<a href="https://abcdelasemociones.sep.gob.mx/" target="_blank">
  										<img src="<?php echo get_template_directory_uri(); ?>/img/banners-h-6.webp" loading="lazy" alt="El ABC de las emociones salud mental para las y los jóvenes"
