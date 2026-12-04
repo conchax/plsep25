@@ -320,10 +320,10 @@
  						<div class="col-lg-4 text-center mt-3 mt-md-3 mt-lg-4 mt-xxl-0">
  							<p class="titulo-servicios-dos">Plan de estudios</p>
  							<p class="parrafo-servicios">
- 								2 años 6 meses <br>
- 								23 módulos <br>
- 								5 áreas disciplinares<br>
- 								Formación para el trabajo
+ 								2 años <br>
+								3 módulos de aprendizaje <br>
+								16 submódulos <br>
+								Acreditación cuatrimestral
  							</p>
  							<a class="btn-leer-mas mx-auto" href="https://prepaenlinea.sep.gob.mx/plan-de-estudios/">
  								Más información
